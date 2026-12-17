@@ -1,0 +1,13 @@
+#canvas-wrapper {
+    height: 80%;
+    aspect-ratio: 1;
+    padding: 15px;
+    border: 2px solid pink;
+}
+
+#maze-canvas {
+    border: 2px solid black;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1;
+}
