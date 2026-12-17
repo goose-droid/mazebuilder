@@ -1,0 +1,44 @@
+{
+    "mapName": "Example Map",
+    "mapWidth": 15 ,
+    "mapHeight": 15,
+    "mapLayout": [
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1, 0, 1, 0],
+        [0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0],
+        [0, 1, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0],
+        [0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 0],
+        [0, 1, 0, 1, 1, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0],
+        [0, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0],
+        [0, 1, 0, 0, 1, 1, 1, 0, 0, 1, 0, 0, 0, 0, 0],
+        [0, 1, 0, 0, 1, 0, 1, 1, 1, 1, 0, 0, 0, 3, 0],
+        [0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 1, 1, 1, 0],
+        [0, 1, 0, 0, 1, 0, 1, 3, 0, 0, 0, 0, 0, 1, 0],
+        [0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 1, 1, 0, 1, 0],
+        [0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 0],
+        [0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0],
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    ],
+    "objects": [
+        {
+            "objectType": "exit-down",
+            "objectCoordinates": [1, 10],
+            "objectNotes": "this is an example exit"
+        },
+        {
+            "objectType": "exit-down",
+            "objectCoordinates": [10, 7],
+            "objectNotes": "this is another example exit"
+        },
+        {
+            "objectType": "exit-down",
+            "objectCoordinates": [8, 13],
+            "objectNotes": "this is a third example exit"
+        },
+        {
+            "objectType": "chest",
+            "objectCoordinates": [1, 2],
+            "objectNotes": "this is an example chest"
+        }
+    ]
+}
